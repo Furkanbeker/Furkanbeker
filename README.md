@@ -4,7 +4,6 @@
 # Mustafa Furkan Beker
 
 Electrical & Electronics Engineer · M.Sc. Telecommunications Engineering @ Istanbul Technical University  
-Wireless Communications · RF Systems · Signal Processing · SDR · Electronic Warfare
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mfurkanbeker)
 [![Google Scholar](https://img.shields.io/badge/GOOGLE_SCHOLAR-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=H-46RMMAAAAJ&hl=tr&oi=ao)
