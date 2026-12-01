@@ -30,8 +30,8 @@ Wireless Communications · RF Systems · Software-Defined Radio · Signal Proces
 ## GitHub Statistics
 
 <p align="center">
-  <img width="54%" src="https://github-readme-stats.vercel.app/api?username=Furkanbeker&show_icons=true&theme=github_dark&hide_border=true&title_color=38bdf8&icon_color=38bdf8&bg_color=0d1117&include_all_commits=true&hide_rank=true" alt="GitHub Statistics"/>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Furkanbeker&layout=compact&theme=github_dark&hide_border=true&title_color=38bdf8&bg_color=0d1117" alt="Most Used Languages"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Furkanbeker&theme=github_dark" alt="GitHub Statistics"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Furkanbeker&theme=github_dark" alt="Most Used Languages"/>
 </p>
 
 ---
@@ -39,7 +39,7 @@ Wireless Communications · RF Systems · Software-Defined Radio · Signal Proces
 ## Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Furkanbeker&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&area_color=164e63&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Activity Graph"/>
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Furkanbeker&theme=github_dark" alt="Contribution Activity"/>
 </p>
 
 ---
